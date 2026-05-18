@@ -1,0 +1,6 @@
+@APLWEB.Server_HostAddress = http://localhost:5190
+
+GET {{APLWEB.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

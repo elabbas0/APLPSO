@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="aplweb.client/aplweb.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="APLWEB.Server/APLWEB.Server.csproj" />
+</Solution>

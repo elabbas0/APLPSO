@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node / frontend artifacts
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# .NET artifacts
+bin/
+obj/
+
+# IDE / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Local uploads / temp
+*.zip
+*.tmp

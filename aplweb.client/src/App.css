@@ -1,0 +1,7 @@
+﻿/* Per-page layout lives in each page component.
+   Only put truly global, cross-page styles here. */
+
+th, td {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
